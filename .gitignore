@@ -1,0 +1,11 @@
+*.jks
+*.keystore
+*.apk
+*.idsig
+localpass
+.env*
+classes/
+dex/
+android-*/
+jdk*/
+*.zip
